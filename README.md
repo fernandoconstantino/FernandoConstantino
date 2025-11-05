@@ -6,8 +6,8 @@
 
 ### 🧑‍💻 Sobre Mim
 
-Oi! Sou **Fernando Francisco Constantino**, tenho **22 anos** e sou de **Joinville - SC, Brasil** 🇧🇷  
-Sou apaixonado por tecnologia e por desenvolver soluções que fazem a diferença.  
+Oi! Sou **Fernando Francisco Constantino**, tenho **22 anos** e sou de **Joinville - SC, Brasil** 🇧🇷  
+Sou apaixonado por tecnologia e por desenvolver soluções que fazem a diferença.  
 Sempre em busca de aprender mais e evoluir como desenvolvedor.
 
 ---
@@ -18,46 +18,52 @@ Construo sistemas completos — do **frontend** ao **backend**.
 
 #### 🧠 Linguagens & Frameworks
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="35" />
+</p>
+
+#### 💾 Banco de Dados
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="35" />
 </p>
 
 #### 🛠️ Ferramentas & Controle de Versão
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35" />
 </p>
 
 ---
 
 ### 🎓 Formação Acadêmica
 
-- 🎓 **Gestão da Tecnologia da Informação** — Uniasselvi  
-- 🎓 **Cursando Sistemas da Informação** — SENAI Joinville  
+- 🎓 **Gestão da Tecnologia da Informação** — Uniasselvi  
+- 🎓 **Cursando Sistemas da Informação** — SENAI Joinville  
 
 ---
 
 ### 🌟 Projetos em Destaque
 
-- 💻 **[EscalAgil](https://github.com/seuusuario/EscalAgil)**  
-  Sistema inteligente para criação automática de escalas de trabalho.  
+- 💻 **[EscalAgil](https://github.com/seuusuario/EscalAgil)**  
+  Sistema inteligente para criação automática de escalas de trabalho.  
 
-- ⚙️ **[Outros Projetos](https://github.com/seuusuario?tab=repositories)**  
-  Explore mais no meu perfil do GitHub!
+- ⚙️ **[Outros Projetos](https://github.com/seuusuario?tab=repositories)**  
+  Explore mais no meu perfil do GitHub!
 
 ---
 
 ### 📫 Contato
 
-- 📧 **fernando_constant@estudante.sesisenai.org.br**  
-- 🌐 [LinkedIn](https://www.linkedin.com/in/fernando-constantino-8551b8257/)  
-- 💬 Aberto a colaborações, freelas e novas oportunidades!
+- 📧 **fernando_constant@estudante.sesisenai.org.br**  
+- 🌐 [LinkedIn](https://www.linkedin.com/in/fernando-constantino-8551b8257/)  
 
 ---
 
